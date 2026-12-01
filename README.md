@@ -26,5 +26,5 @@ Junior Python or Django roles, internships, and freelance work.
 
 ## Contact
 
-- Portfolio: https://umar-abdulmalik.github.io
+- Portfolio: https://umar-abdulmalik.github.io/Portfolio.github.io
 - GitHub: [Umar-Abdulmalik](https://github.com/Umar-Abdulmalik)
