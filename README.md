@@ -10,7 +10,7 @@ a dashboard with charts and overdue alerts, and a login-protected editor.
 
 🔗 **Live demo:** https://abdulmalik101.pythonanywhere.com
 💻 **Code:** https://github.com/Umar-Abdulmalik/SkyLog
-
+![SkyLog live map](https://raw.githubusercontent.com/Umar-Abdulmalik/SkyLog/main/docs/Live-Map.png)
 ## More projects
 
 - [Parts Inventory System](https://github.com/Umar-Abdulmalik/Parts-Inventory): Python and SQLite command-line inventory tracker with tests
